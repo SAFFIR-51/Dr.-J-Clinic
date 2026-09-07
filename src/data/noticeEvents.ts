@@ -17,16 +17,16 @@ export const ALWAYS: NoticeEvent[] = [
     contentImages: ['/이벤트/1.1.png', '/이벤트/1.2.png', '/이벤트/1.3.png'],
   },
   {
-    id: 8, tab: 'always',
-    title: '울쎄라피 프라임',
-    thumbnail: '/이벤트/8.png',
-    contentImages: ['/이벤트/8.1.png'],
-  },
-  {
     id: 2, tab: 'always',
     title: '제증명 수수료 · 비급여 치료 금액안내',
     thumbnail: '/이벤트/2.png',
     contentImages: ['/이벤트/2.1.png'],
+  },
+  {
+    id: 8, tab: 'always',
+    title: '울쎄라피 프라임',
+    thumbnail: '/이벤트/8.png',
+    contentImages: ['/이벤트/8.1.png'],
   },
 ];
 
