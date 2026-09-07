@@ -17,6 +17,12 @@ export const ALWAYS: NoticeEvent[] = [
     contentImages: ['/이벤트/1.1.png', '/이벤트/1.2.png', '/이벤트/1.3.png'],
   },
   {
+    id: 8, tab: 'always',
+    title: '울쎄라피 프라임',
+    thumbnail: '/이벤트/8.png',
+    contentImages: ['/이벤트/8.1.png'],
+  },
+  {
     id: 2, tab: 'always',
     title: '제증명 수수료 · 비급여 치료 금액안내',
     thumbnail: '/이벤트/2.png',
@@ -43,6 +49,12 @@ export const SEASON: NoticeEvent[] = [
     title: '가을맞이 피부 이벤트',
     thumbnail: '/이벤트/7.png',
     contentImages: ['/이벤트/7.1.png'],
+  },
+  {
+    id: 9, tab: 'season',
+    title: '탄력 리프팅 · 울쎄라피 프라임 이벤트',
+    thumbnail: '/이벤트/9.png',
+    contentImages: ['/이벤트/9.1.png'],
   },
 ];
 
