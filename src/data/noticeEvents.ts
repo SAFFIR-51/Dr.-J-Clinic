@@ -14,7 +14,7 @@ export const ALWAYS: NoticeEvent[] = [
     id: 1, tab: 'always',
     title: '고객맞춤 상시혜택 프로그램',
     thumbnail: '/이벤트/1.png',
-    contentImages: ['/이벤트/1.1.png', '/이벤트/1.2.png', '/이벤트/1.3.png'],
+    contentImages: ['/이벤트/1.1.png', '/이벤트/1.2-nov2026.png', '/이벤트/1.3.png'],
   },
   {
     id: 2, tab: 'always',
@@ -42,19 +42,25 @@ export const SEASON: NoticeEvent[] = [
     id: 4, tab: 'season',
     title: '시즌 이벤트',
     thumbnail: '/이벤트/4.png',
-    contentImages: ['/이벤트/4.1.png', '/이벤트/4.2.png', '/이벤트/4.3.png'],
+    contentImages: ['/이벤트/4.1-nov2026.png', '/이벤트/4.2.png', '/이벤트/4.3.png'],
   },
   {
     id: 7, tab: 'season',
-    title: '가을맞이 피부 이벤트',
-    thumbnail: '/이벤트/7.png',
-    contentImages: ['/이벤트/7.1.png'],
+    title: '11월 이벤트',
+    thumbnail: '/이벤트/nov2026-care.png',
+    contentImages: ['/이벤트/nov2026-care.png'],
+  },
+  {
+    id: 10, tab: 'season',
+    title: '11월 수험생 이벤트',
+    thumbnail: '/이벤트/nov2026-student.png',
+    contentImages: ['/이벤트/nov2026-student.png'],
   },
   {
     id: 9, tab: 'season',
     title: '탄력 리프팅 · 울쎄라피 프라임 이벤트',
     thumbnail: '/이벤트/9.png',
-    contentImages: ['/이벤트/9.1.png'],
+    contentImages: ['/이벤트/9.1-ongoing.png'],
   },
 ];
 
