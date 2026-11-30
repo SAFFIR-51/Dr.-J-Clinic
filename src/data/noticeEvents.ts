@@ -20,7 +20,7 @@ export const ALWAYS: NoticeEvent[] = [
     id: 2, tab: 'always',
     title: '제증명 수수료 · 비급여 치료 금액안내',
     thumbnail: '/이벤트/2.png',
-    contentImages: ['/이벤트/2.1.png'],
+    contentImages: ['/이벤트/2.1-dec2026.png'],
   },
   {
     id: 8, tab: 'always',
@@ -46,15 +46,15 @@ export const SEASON: NoticeEvent[] = [
   },
   {
     id: 7, tab: 'season',
-    title: '11월 이벤트',
-    thumbnail: '/이벤트/nov2026-care.png',
-    contentImages: ['/이벤트/nov2026-care.png'],
+    title: '12월 연말 케어 컬렉션',
+    thumbnail: '/이벤트/dec2026-care.png',
+    contentImages: ['/이벤트/dec2026-care.png'],
   },
   {
     id: 10, tab: 'season',
-    title: '11월 수험생 이벤트',
-    thumbnail: '/이벤트/nov2026-student.png',
-    contentImages: ['/이벤트/nov2026-student.png'],
+    title: '12월 연말 어워즈 이벤트',
+    thumbnail: '/이벤트/dec2026-awards.png',
+    contentImages: ['/이벤트/dec2026-awards.png'],
   },
   {
     id: 9, tab: 'season',
