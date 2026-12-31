@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, Navigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ArrowLeft } from 'lucide-react';
 import ArcHero from '../components/ArcHero';
@@ -9,7 +9,10 @@ import { ALL_EVENTS } from '../data/noticeEvents';
 export default function NoticeDetail() {
   const { id } = useParams<{ id: string }>();
   const { t } = useLanguage();
-  const event = ALL_EVENTS.find(e => e.id === Number(id)) ?? ALL_EVENTS[0];
+  const event = ALL_EVENTS.find(e => e.id === Number(id) && !e.hidden);
+
+  // 삭제되었거나 없는 이벤트 주소는 목록으로 이동
+  if (!event) return <Navigate to="/notice" replace />;
 
   return (
     <>
