@@ -23,7 +23,7 @@ function EventCard({ item, index }: { item: NoticeEvent; index: number }) {
         <img
           src={item.thumbnail}
           alt={item.title}
-          style={(item.id === 7 || item.id === 10) ? { objectPosition: 'top' } : undefined}
+          style={item.id === 3 ? { objectPosition: 'top' } : undefined}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
         />
         {/* 호버 오버레이 */}
