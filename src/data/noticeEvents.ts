@@ -28,15 +28,15 @@ export const ALWAYS: NoticeEvent[] = [
     thumbnail: '/이벤트/8.png',
     contentImages: ['/이벤트/8.1.png'],
   },
+];
+
+export const SEASON: NoticeEvent[] = [
   {
-    id: 3, tab: 'always',
+    id: 3, tab: 'season',
     title: '평일 이벤트',
     thumbnail: '/이벤트/weekday-jan2027.jpg',
     contentImages: ['/이벤트/weekday-jan2027.jpg'],
   },
-];
-
-export const SEASON: NoticeEvent[] = [
   {
     id: 4, tab: 'season',
     title: '시즌 이벤트',
